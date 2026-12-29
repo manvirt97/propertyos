@@ -1,13 +1,13 @@
 {
   "version": 1,
   "source": "Bank of Canada Valet API",
-  "checked_at": "2026-12-24T20:40:18.217Z",
+  "checked_at": "2026-12-29T21:50:55.735Z",
   "observations": {
     "policy": {
       "series": "V39079",
-      "date": "2026-12-23",
+      "date": "2026-12-28",
       "rate": 2.75,
-      "previousDate": "2026-12-22",
+      "previousDate": "2026-12-25",
       "previousRate": 2.75
     },
     "prime": {
